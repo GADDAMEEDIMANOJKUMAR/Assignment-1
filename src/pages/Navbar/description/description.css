@@ -1,0 +1,70 @@
+.description{
+    /* width: 100%; */
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.img-container{
+    background-image: url("https://res.cloudinary.com/dn0v6bhw1/image/upload/v1676706950/c7bd40052191c1ff13f591e4bee37222f09c7176_1_xxejdl.png");
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: auto;
+}
+
+.img{
+    width: 600px;
+    height: 600px   ;
+    
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.icon{
+    width: 15%;
+    height: 100px;
+}
+.desc{
+    width: 80%;
+    height: auto;
+    margin-left: 0px;
+    font-family: 'Arial', sans-serif;
+}
+@media (max-width: 768px) {
+    .description {
+      display: flex;
+      flex-direction: column;
+        align-items: center;
+        width: 100vh;
+        font-size: 40px;
+    }
+    .img-container {
+      width: 100%;
+      height: auto;
+    }
+    .img {
+      width: 100%;
+      height: auto;
+    }
+    .desc {
+      width: 90%;
+      margin-left: 0;
+    }
+    .icons {
+      gap: 5px;
+      margin-top: 10px;
+    }
+    .icon {
+      width: 15%;
+      height: auto;
+      margin: 10px;
+    }
+   
+}
